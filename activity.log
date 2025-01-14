@@ -4658,3 +4658,4 @@
 2025-11-20 09:33:22 better error handling
 2025-06-15 01:29:12 optimize function
 2025-11-04 18:26:07 add helper function
+2025-01-14 17:27:01 add fallback
