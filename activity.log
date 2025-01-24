@@ -3010,3 +3010,4 @@
 2025-11-11 14:24:47 patch vulnerability
 2025-07-06 01:23:25 improve logging format
 2025-07-31 20:16:00 improve caching
+2025-01-24 05:47:13 fix encoding issue
