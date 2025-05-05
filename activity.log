@@ -7326,3 +7326,4 @@
 2025-11-01 21:49:50 upgrade dependencies
 2025-09-21 21:27:17 fix config bug
 2025-11-19 22:26:04 add tests
+2025-05-05 09:36:03 simplify logic
