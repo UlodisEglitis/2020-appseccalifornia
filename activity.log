@@ -1824,3 +1824,4 @@
 2025-05-16 20:06:07 clean project structure
 2025-09-28 14:13:18 optimize queries
 2025-08-24 15:02:03 fix config bug
+2025-05-24 00:47:55 add fallback
