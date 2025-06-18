@@ -7448,3 +7448,4 @@
 2025-05-16 00:04:39 stabilize build
 2025-07-21 15:43:29 fix crash issue
 2025-09-24 07:25:28 better error handling
+2025-06-18 15:14:55 simplify logic
