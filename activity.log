@@ -4904,3 +4904,4 @@
 2025-08-21 12:15:54 fix config bug
 2025-03-26 15:11:22 cleanup code
 2025-05-31 02:30:32 fix timezone issue
+2025-06-29 09:06:12 remove debug output
