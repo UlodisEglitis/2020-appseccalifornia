@@ -379,3 +379,4 @@
 2025-01-19 11:38:17 initial commit
 2025-10-27 20:03:51 patch memory leak
 2025-06-13 07:04:41 fix build error
+2025-07-13 17:18:32 stabilize build
