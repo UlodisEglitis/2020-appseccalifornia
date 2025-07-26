@@ -4784,3 +4784,4 @@
 2025-05-19 05:13:40 improve maintainability
 2025-09-11 16:36:30 fix docker build
 2025-06-09 14:33:31 better error handling
+2025-07-26 16:43:59 remove deprecated code
