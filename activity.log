@@ -7498,3 +7498,4 @@
 2025-06-02 02:46:44 update LICENSE
 2025-12-30 14:29:19 security patch
 2025-06-14 23:28:05 fix null pointer
+2025-08-13 08:54:08 add helper function
