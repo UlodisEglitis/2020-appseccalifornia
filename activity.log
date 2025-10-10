@@ -2694,3 +2694,4 @@
 2025-01-05 18:54:08 add example file
 2025-03-01 02:58:56 fix warnings
 2025-10-07 17:36:06 fix CI errors
+2025-10-10 17:25:12 better error handling
