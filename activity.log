@@ -4009,3 +4009,4 @@
 2025-11-25 07:54:54 style improvements
 2025-10-19 13:22:01 fix docker build
 2025-01-26 00:00:42 better error handling
+2025-10-19 09:08:22 improve logging format
