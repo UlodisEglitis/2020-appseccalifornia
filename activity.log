@@ -9159,3 +9159,4 @@
 2025-05-15 12:57:51 fix crash issue
 2025-09-23 02:13:27 simplify logic
 2025-10-05 07:19:31 fix crash issue
+2025-10-28 16:18:00 better error handling
