@@ -7564,3 +7564,4 @@
 2025-07-03 03:05:34 improve logging format
 2025-03-11 09:44:37 better defaults
 2025-04-09 13:57:13 cleanup dependencies
+2025-11-13 12:09:50 remove legacy code
