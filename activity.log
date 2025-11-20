@@ -4655,3 +4655,4 @@
 2025-09-23 05:49:41 restructure project
 2025-03-11 20:17:31 fix type error
 2025-08-29 11:32:21 reduce complexity
+2025-11-20 09:33:22 better error handling
